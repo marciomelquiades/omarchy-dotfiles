@@ -1,0 +1,6 @@
+2025/11/03-21:47:00.470 5 Reusing MANIFEST /home/marciomelquiades/.config/chromium/Default/Local Storage/leveldb/MANIFEST-000001
+2025/11/03-21:47:00.478 5 Recovering log #3
+2025/11/03-21:47:00.479 5 Reusing old log /home/marciomelquiades/.config/chromium/Default/Local Storage/leveldb/000003.log 
+2025/11/03-21:48:00.483 7 Level-0 table #5: started
+2025/11/03-21:48:00.490 7 Level-0 table #5: 108916 bytes OK
+2025/11/03-21:48:00.493 7 Delete type=0 #3
